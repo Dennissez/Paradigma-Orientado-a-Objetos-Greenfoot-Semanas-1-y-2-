@@ -59,10 +59,27 @@ linear-gradient(rgba(37,99,235,.12) 1px,transparent 1px);background-size:28px 28
 .counterDots{display:flex;gap:8px;align-items:center;justify-content:center;font-size:28px}
 .counterDots span{background:#eef2ff;border:1px solid #c7d2fe;border-radius:14px;padding:8px 12px;font-weight:900;font-size:18px}
 
+
+/* === Semana 2 rediseñada para estudiar === */
+.studyExercise{border:1px solid var(--line);border-radius:24px;background:#fff;margin:24px 0;padding:0;overflow:hidden;box-shadow:var(--shadow)}
+.studyHead{padding:18px 22px;background:linear-gradient(90deg,#eaf0ff,#fff);border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.studyHead h3{margin:0;color:#0b2f86;font-size:24px}.numTag{background:#0b4dbb;color:#fff;border-radius:10px;padding:7px 12px;font-weight:900}.objective{font-weight:800;color:#0f172a}.studyBody{padding:18px}.goalGrid{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:14px;align-items:stretch;margin-bottom:16px}.visualBox{background:#f8fbff;border:1px solid #bfdbfe;border-radius:18px;padding:14px;min-height:170px}.visualTitle{font-weight:900;color:#0b4dbb;margin-bottom:10px;text-transform:uppercase;font-size:14px}.memoryCard{border:2px solid #10b981;background:#ecfdf5;border-radius:14px;padding:12px;font-weight:900;display:inline-block;min-width:125px}.miniGoal ul{margin:8px 0 0 20px}.processGrid{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:14px;margin:16px 0}.stepPanel{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}.stepPanel h4{margin:0;padding:10px 14px;background:#eef2ff;color:#1e3a8a}.stepPanel.red h4{background:#fef2f2;color:#991b1b}.stepPanel.green h4{background:#ecfdf5;color:#166534}.stepPanel.orange h4{background:#fff7ed;color:#9a3412}.stepPanel .inner{padding:12px}.del{border-left:5px solid #ef4444;background:#fff7f7;padding:10px;border-radius:12px;margin:8px 0}.add{border-left:5px solid #10b981;background:#f0fdf4;padding:10px;border-radius:12px;margin:8px 0}.change{border-left:5px solid #f59e0b;background:#fffbeb;padding:10px;border-radius:12px;margin:8px 0}.codeExplainWrap{border:1px solid #bfdbfe;border-radius:18px;overflow:hidden;margin:16px 0;background:#fff}.codeExplainTitle{background:#0b4dbb;color:white;font-weight:900;padding:10px 14px}.codeExplainGrid{display:grid;grid-template-columns:1fr 1.15fr}.finalCode{background:#0f172a;color:#e5e7eb;margin:0;border-radius:0;min-height:360px}.explainRows{display:flex;flex-direction:column}.explainRow{display:grid;grid-template-columns:.65fr 1.25fr;gap:10px;padding:12px;border-bottom:1px solid #dbe4f0;align-items:center}.explainRow:last-child{border-bottom:0}.explainRow.blue{border-left:5px solid #2453d6;background:#f8fbff}.explainRow.green{border-left:5px solid #10b981;background:#ecfdf5}.explainRow.orange{border-left:5px solid #f59e0b;background:#fff7ed}.explainRow.purple{border-left:5px solid #7c3aed;background:#f5f3ff}.explainCode{background:#e2e8f0;border-radius:10px;padding:8px;font-family:Consolas,Monaco,monospace;font-size:13px;white-space:pre-wrap}.afterGrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:14px}.bigArrow{font-size:28px;color:#2453d6;font-weight:900}.plane{position:relative;height:180px;background:linear-gradient(90deg,rgba(37,99,235,.12) 1px,transparent 1px),linear-gradient(rgba(37,99,235,.12) 1px,transparent 1px);background-size:28px 28px;border-left:3px solid #0f172a;border-bottom:3px solid #0f172a;margin:18px;border-radius:0 0 4px 0}.point{position:absolute;width:14px;height:14px;background:#16a34a;border-radius:50%;transform:translate(-50%,-50%)}.axisLabel{position:absolute;font-weight:900}.fuelMini{height:24px;border:2px solid #059669;border-radius:999px;overflow:hidden;background:white}.fuelMini span{display:block;height:100%;background:#bbf7d0}.quizBox{border:1px solid #fed7aa;background:#fff7ed;border-radius:16px;padding:12px}.memoryFlow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.tinyObject{background:#ecfdf5;border:2px solid #10b981;border-radius:12px;padding:10px;font-weight:900;min-width:105px;text-align:center}.screenSmall{position:relative;min-height:160px;border:2px solid #1d4ed8;border-radius:16px;background:#dbeafe;overflow:hidden}.screenSmall:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.18) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.18) 1px,transparent 1px);background-size:28px 28px}.screenActor{position:absolute;font-size:30px;z-index:2}.miniPath{position:absolute;border-top:4px dashed rgba(15,23,42,.35);z-index:1}.summaryStrip{border:1px solid #fed7aa;background:#fff7ed;border-radius:16px;padding:12px;margin-top:14px;font-weight:800}
+@media(max-width:1000px){.goalGrid,.processGrid,.afterGrid,.codeExplainGrid{grid-template-columns:1fr}.explainRow{grid-template-columns:1fr}.finalCode{min-height:unset}}
+
+
+
+/* === Mejoras de estudio: memorizar, errores y preguntas === */
+.goalGrid .visualBox:first-child{grid-column:1/-1;min-height:230px;border-width:2px;background:linear-gradient(180deg,#f8fbff,#eef7ff)}
+.goalGrid .visualBox:first-child .visualTitle{font-size:15px}
+.studyBoost{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:16px}
+.studyBoost .boostCard{border-radius:18px;padding:14px;border:1px solid var(--line);background:#fff}
+.boostCard h4{margin:0 0 8px;font-size:17px;color:#0f172a}.boostCard ul{margin:8px 0 0 20px;padding-left:0}.boostCard li{margin:5px 0}.memory{background:#eef2ff!important;border-color:#c7d2fe!important}.errors{background:#fef2f2!important;border-color:#fecaca!important}.questions{background:#fff7ed!important;border-color:#fed7aa!important}.goodbad{display:grid;gap:8px}.badExample{border-left:5px solid #ef4444;background:#fff;padding:8px;border-radius:10px}.goodExample{border-left:5px solid #10b981;background:#fff;padding:8px;border-radius:10px}.questionItem{background:white;border:1px solid #fed7aa;border-radius:12px;padding:9px;margin:8px 0}.studyWide{grid-column:1/-1}.diffTable td:first-child{font-weight:900;color:#1e3a8a}.studyNote{border-left:6px solid #2453d6;background:#eff6ff;border-radius:14px;padding:14px;margin-top:14px}
+@media(max-width:1000px){.studyBoost{grid-template-columns:1fr}.goalGrid .visualBox:first-child{grid-column:auto}}
+
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="logo">Paradigma Orientado a Objetos · Greenfoot</div><h1>Guía visual de estudio<br>Semanas 1 y 2 · Versión final</h1><p class="subtitle">Versión final: Semana 1 completa, Semana 2 explicada línea por línea, visuales de apoyo y práctica de código sin perder el diseño original.</p><div class="chips"><span class="chip">Métodos, no comandos</span><span class="chip">Desde plantilla Greenfoot</span><span class="chip">Atributos · constructores</span><span class="chip">Getters y setters explicados</span><span class="chip">Act · Run · Reset</span></div></div></header>
+<header><div class="wrap"><div class="logo">Paradigma Orientado a Objetos · Greenfoot</div><h1>Guía visual de estudio<br>Semanas 1 y 2 · explicada</h1><p class="subtitle">Semana 1 se conserva completa y Semana 2 se reordena para estudiar: dibujo, base, cambios, código terminado y explicación al lado.</p><div class="chips"><span class="chip">Métodos, no comandos</span><span class="chip">Desde plantilla Greenfoot</span><span class="chip">Atributos · constructores</span><span class="chip">Getters y setters explicados</span><span class="chip">Act · Run · Reset</span></div></div></header>
 <nav><div class="wrap"><a class="navbtn" href="#inicio">Inicio</a><a class="navbtn" href="#conceptos">Conceptos</a><a class="navbtn" href="#semana1">Semana 1</a><a class="navbtn" href="#semana2">Semana 2</a><a class="navbtn" href="#figuras">Figuras</a><a class="navbtn" href="#practica">Práctica</a><a class="navbtn" href="#chuleta">Chuleta</a></div></nav>
 <main class="wrap">
 <section class="card heroGrid" id="inicio"><div><span class="tag cyan">Cómo usar esta guía</span><h2>La clave es saber dónde empezar</h2><p>Cuando Greenfoot crea una clase, aparece una plantilla con comentarios, un constructor vacío y a veces un método de ejemplo. Esta guía muestra cómo transformar esa plantilla en la respuesta del ejercicio, sin saltarse pasos.</p><div class="warn"><b>Importante:</b> en Greenfoot no se usan “comandos” como una consola. Se usan <b>métodos</b>: algunos se llaman con clic derecho sobre el objeto, otros se ejecutan con <span class="kbd">Act</span> o <span class="kbd">Run</span>.</div></div><div class="box blue"><h3>Patrón para Semana 2</h3><ol class="steps"><li>Leer qué atributos pide.</li><li>Ubicar dónde va cada atributo.</li><li>Crear constructor por defecto.</li><li>Crear constructor con parámetros, si lo pide.</li><li>Agregar getters para leer datos.</li><li>Agregar setters para cambiar datos.</li><li>Compilar y probar en Greenfoot.</li></ol></div></section>
@@ -174,10 +191,17 @@ linear-gradient(rgba(37,99,235,.12) 1px,transparent 1px);background-size:28px 28
 <div class="warn"><b>Resumen Semana 1:</b> se aprende a probar métodos heredados de Actor y a entender que un actor visible puede moverse, girar, consultar su posición, consultar su rotación o detectar si está en el borde.</div>
 </section>
 
-<section class="card" id="semana2"><span class="tag orange">Semana 2</span><h2>POO aplicada: código explicado desde la plantilla</h2><p>En estos ejercicios ya importa el código interno de las clases. Cada sección muestra qué parte de la plantilla se usa y para qué sirve.</p>
-
-<div class="exercise" id="s2e1"><div class="exTitle"><span class="badge orange">Ej. 1</span><h3>Punto: atributos, constructores, getters y setters</h3></div>
-<div class="grid2"><div class="box orange"><h3>Qué ves al crear la clase</h3><p>Greenfoot puede dejar una plantilla con una variable <span class="pill">x</span>, un constructor vacío y un método de ejemplo. Esa plantilla es solo una base.</p><pre><code>public class Punto
+<section class="card" id="semana2"><span class="tag orange">Semana 2</span><h2>POO aplicada: primero entiendo el dibujo, después el código</h2><p>Esta parte fue reordenada para estudiar: cada ejercicio comienza con una visualización de lo que se quiere lograr, luego muestra la base, qué se borra/agrega, el código terminado y la explicación alineada al lado del código.</p>
+<div class="studyExercise" id="s2e1">
+  <div class="studyHead"><span class="numTag">Ej. 1</span><h3>Punto: coordenadas, constructores, getters y setters</h3><span class="objective">🎯 Crear una clase que guarde X e Y.</span></div>
+  <div class="studyBody">
+    <div class="goalGrid">
+      <div class="visualBox"><div class="visualTitle">1. ¿Qué hace este ejercicio?</div><div class="plane"><span class="axisLabel" style="right:-18px;bottom:-8px">X</span><span class="axisLabel" style="left:-16px;top:-18px">Y</span><span class="point" style="left:70%;top:30%"></span><span class="labelFloat" style="left:62%;top:22%">Punto(300,200)</span></div><div class="memoryCard">Punto p1<br>X = 300<br>Y = 200</div><p>La clase Punto no dibuja un actor: guarda coordenadas.</p></div>
+      <div class="visualBox miniGoal"><div class="visualTitle">Resultado que debes imaginar</div><p>Antes del código, piensa en el objeto y sus datos internos.</p><ul><li>Qué datos guarda.</li><li>Qué métodos permiten leerlos o cambiarlos.</li><li>Qué pasa cuando se ejecuta.</li></ul></div>
+      <div class="visualBox"><div class="visualTitle">Idea para la prueba</div><p>Si te preguntan por este ejercicio, normalmente debes reconocer <b>atributos</b>, <b>constructores</b>, <b>métodos</b> y el <b>resultado final</b>.</p></div>
+    </div>
+    <div class="processGrid">
+      <div class="stepPanel"><h4>2. Base / plantilla</h4><div class="inner"><pre><code>public class Punto
 {
     private int x;
 
@@ -189,28 +213,11 @@ linear-gradient(rgba(37,99,235,.12) 1px,transparent 1px);background-size:28px 28
     {
         return x + y;
     }
-}</code></pre></div><div class="box"><h3>Qué debes hacer</h3><ol class="steps orange"><li>Reemplazar <span class="pill">private int x;</span> por <span class="pill">private int X;</span> y <span class="pill">private int Y;</span>.</li><li>Usar el constructor vacío para dejar X=300 e Y=200.</li><li>Borrar <span class="pill">sampleMethod()</span>, porque no lo pide el ejercicio.</li><li>Agregar el segundo constructor.</li><li>Agregar getters y setters.</li></ol></div></div>
-<div class="box blue"><h3>¿Qué significa cada parte del código?</h3><div class="lineExplain"><code>private int X;<br>private int Y;</code><div><b>Atributos.</b> Son datos internos del objeto. X guarda la posición horizontal e Y la posición vertical. Son <b>private</b> para que no se cambien directamente desde fuera.</div></div><div class="lineExplain"><code>public Punto()</code><div><b>Constructor por defecto.</b> Se ejecuta cuando se crea un punto sin datos: <span class="pill">new Punto()</span>.</div></div><div class="lineExplain"><code>this.X = 300;<br>this.Y = 200;</code><div>Guarda los valores iniciales dentro del objeto. El punto nace con X=300 e Y=200.</div></div><div class="lineExplain"><code>public Punto(int X, int Y)</code><div><b>Constructor con parámetros.</b> Se usa cuando quieres crear el punto con coordenadas propias: <span class="pill">new Punto(100,50)</span>.</div></div><div class="lineExplain"><code>this.X = X;</code><div><b>Traducción:</b> “el X del objeto recibe el X que llegó como dato”. Si escribes <span class="pill">new Punto(100,50)</span>, entonces this.X queda en 100.</div></div></div>
-<div class="box green"><h3>Getters y setters explicados con caja</h3><p>Imagina que <span class="pill">p1</span> es una caja con dos datos:</p><div class="answer">p1<br>├─ X = 300<br>└─ Y = 200</div><div class="lineExplain"><code>public int getX() {<br>    return X;<br>}</code><div><b>getX()</b> significa “dame X”. Si X vale 300, devuelve 300. No cambia nada, solo lee.</div></div><div class="lineExplain"><code>public int getY() {<br>    return Y;<br>}</code><div><b>getY()</b> significa “dame Y”. Si Y vale 200, devuelve 200.</div></div><div class="lineExplain"><code>public void setX(int X) {<br>    this.X = X;<br>}</code><div><b>setX()</b> cambia X. Si haces <span class="pill">p1.setX(500)</span>, antes X era 300 y después X queda 500. <b>void</b> significa que no devuelve un resultado, solo modifica.</div></div><div class="lineExplain"><code>public void setY(int Y) {<br>    this.Y = Y;<br>}</code><div><b>setY()</b> cambia Y. Si haces <span class="pill">p1.setY(100)</span>, Y queda 100.</div></div></div>
-<div class="grid2"><div class="box"><h3>Antes y después</h3><div class="flow"><span class="bubble orange">p1<br>X=300<br>Y=200</span><span class="arrow">setX(500)</span><span class="bubble green">p1<br>X=500<br>Y=200</span></div><div class="flow"><span class="bubble orange">p1<br>X=500<br>Y=200</span><span class="arrow">setY(100)</span><span class="bubble green">p1<br>X=500<br>Y=100</span></div></div><div class="box"><h3>Idea clave</h3><p><span class="pill">get</span> obtiene información. <span class="pill">set</span> cambia información.</p><div class="warn"><b>No se ve en el mundo</b> porque Punto no hereda de Actor. Sirve para guardar coordenadas y usarlas después.</div></div></div>
-<div class="box cyan"><h3>Dibujo: Punto guarda una coordenada</h3>
-<div class="grid2">
-  <div class="visualScene">
-    <div class="axisGrid">
-      <span class="labelFloat" style="left:12px;top:8px">X aumenta →</span>
-      <span class="labelFloat" style="right:10px;bottom:8px">Y aumenta ↓</span>
-      <span class="dotPoint" style="left:58%;top:58%"></span>
-      <span class="labelFloat" style="left:62%;top:55%">Punto(300,200)</span>
+}</code></pre></div></div>
+      <div class="stepPanel red"><h4>3. Qué se elimina o cambia</h4><div class="inner"><div class="del">❌ <b>Se elimina</b> <code>sampleMethod()</code> porque Greenfoot lo deja como ejemplo, pero el ejercicio no lo pide.</div><div class="del">🟡 <b>Se reemplaza</b> <code>private int x;</code> por dos atributos: <code>X</code> e <code>Y</code>.</div></div></div>
+      <div class="stepPanel green"><h4>4. Qué se agrega</h4><div class="inner"><div class="add">🟢 <code>private int X;</code> y <code>private int Y;</code>.</div><div class="add">🟢 Constructor por defecto: deja X=300 e Y=200.</div><div class="add">🟢 Constructor con parámetros: permite crear <code>new Punto(100,50)</code>.</div><div class="add">🟢 Getters y setters para leer y modificar X/Y.</div></div></div>
     </div>
-  </div>
-  <div class="box">
-    <p><b>Idea:</b> el Punto no es una imagen. Es una cajita de datos.</p>
-    <div class="answer">Punto p1<br>├─ X = 300<br>└─ Y = 200</div>
-    <p>Después otro actor podría usar esos valores para ubicarse.</p>
-  </div>
-</div></div>
-
-<details><summary>Ver código final del ejercicio 1</summary><pre><code>public class Punto {
+    <div class="codeExplainWrap"><div class="codeExplainTitle">5. Código terminado y explicación al lado</div><div class="codeExplainGrid"><div><pre class="finalCode"><code>public class Punto {
     private int X;
     private int Y;
 
@@ -224,24 +231,75 @@ linear-gradient(rgba(37,99,235,.12) 1px,transparent 1px);background-size:28px 28
         this.Y = Y;
     }
 
-    public int getX(){ return X; }
-    public int getY(){ return Y; }
-    public void setX(int X){ this.X = X; }
-    public void setY(int Y){ this.Y = Y; }
-}</code></pre></details></div>
+    public int getX(){
+        return X;
+    }
 
-<div class="exercise" id="s2e2"><div class="exTitle"><span class="badge orange">Ej. 2</span><h3>PruebaPunto: crear objetos y mostrar datos</h3></div><div class="grid2"><div class="box orange"><h3>Qué me piden</h3><p>Crear una clase que pruebe la clase Punto. Aquí no aparece nada en el mundo; se crean objetos en memoria.</p><pre><code>Punto p1 = new Punto();
-Punto p2 = new Punto(100,50);</code></pre></div><div class="box"><h3>Traducción</h3><div class="lineExplain"><code>Punto p1</code><div>Declara una variable llamada p1 que puede guardar un objeto de tipo Punto.</div></div><div class="lineExplain"><code>new Punto()</code><div>Crea un Punto usando el constructor por defecto. Queda X=300, Y=200.</div></div><div class="lineExplain"><code>new Punto(100,50)</code><div>Crea un Punto usando el constructor con parámetros. Queda X=100, Y=50.</div></div></div></div><div class="box green"><h3>¿Cómo se muestran las coordenadas?</h3><pre><code>System.out.println("P1 = (" + p1.getX() + "," + p1.getY() + ")");</code></pre><div class="lineExplain"><code>p1.getX()</code><div>Pide el valor X guardado en p1. Devuelve 300.</div></div><div class="lineExplain"><code>p1.getY()</code><div>Pide el valor Y guardado en p1. Devuelve 200.</div></div><div class="lineExplain"><code>System.out.println(...)</code><div>Muestra el texto en la consola. No crea un actor visible.</div></div></div><div class="answer"><b>Resultado esperado:</b><br>P1 = (300,200)<br>P2 = (100,50)</div>
-<div class="box cyan"><h3>Dibujo: objetos creados en memoria</h3>
-<div class="memoryGrid">
-  <div class="objectBox">p1<br><small>new Punto()</small><br>X=300 · Y=200</div>
-  <div class="objectBox">p2<br><small>new Punto(100,50)</small><br>X=100 · Y=50</div>
-</div>
-<p class="mini">No aparecen en el escenario porque no son actores. Se comprueban mostrando sus datos con <span class="pill">System.out.println()</span>.</p>
-</div>
-<div class="danger"><b>No confundir:</b> p1 y p2 existen mientras se ejecuta el programa, aunque no aparezcan dibujados en Greenfoot.</div></div>
+    public int getY(){
+        return Y;
+    }
 
-<div class="exercise" id="s2e3"><div class="exTitle"><span class="badge orange">Ej. 3</span><h3>Abeja: atributos y constructores desde Greenfoot</h3></div><div class="grid2"><div class="box orange"><h3>Plantilla inicial</h3><p>Cuando creas <span class="pill">Abeja</span> como Actor, Greenfoot suele dejar algo como:</p><pre><code>import greenfoot.*;
+    public void setX(int X){
+        this.X = X;
+    }
+
+    public void setY(int Y){
+        this.Y = Y;
+    }
+}</code></pre></div><div class="explainRows"><div class="explainRow blue"><div class="explainCode">public class Punto {</div><div><b>Se conserva.</b> Declara la clase llamada Punto. Todo lo que está entre llaves pertenece a esta clase.</div></div><div class="explainRow green"><div class="explainCode">private int X;
+private int Y;</div><div><b>Se agregan/cambian.</b> El ejercicio necesita dos coordenadas: X horizontal e Y vertical. Son <code>private</code> porque son datos internos.</div></div><div class="explainRow orange"><div class="explainCode">public Punto(){
+    this.X = 300;
+    this.Y = 200;
+}</div><div><b>Constructor por defecto.</b> Se ejecuta con <code>new Punto()</code>. No recibe datos y deja el punto con X=300 e Y=200.</div></div><div class="explainRow blue"><div class="explainCode">public Punto(int X, int Y){
+    this.X = X;
+    this.Y = Y;
+}</div><div><b>Constructor con parámetros.</b> Se ejecuta con <code>new Punto(100,50)</code>. El 100 queda en X y el 50 queda en Y.</div></div><div class="explainRow green"><div class="explainCode">getX() / getY()</div><div><b>Getters.</b> Sirven para leer los valores guardados. No cambian el objeto, solo devuelven una respuesta con <code>return</code>.</div></div><div class="explainRow orange"><div class="explainCode">setX(int X) / setY(int Y)</div><div><b>Setters.</b> Sirven para modificar los valores guardados. Son <code>void</code> porque no devuelven nada; solo cambian el objeto.</div></div></div></div></div>
+    <div class="afterGrid"><div class="visualBox"><div class="visualTitle">6. Ejecución</div><div class="memoryFlow"><span class="pill">new Punto()</span><span class="bigArrow">→</span><div class="tinyObject">X=300<br>Y=200</div></div><br><div class="memoryFlow"><span class="pill">new Punto(100,50)</span><span class="bigArrow">→</span><div class="tinyObject">X=100<br>Y=50</div></div></div><div class="visualBox"><div class="visualTitle">7. En memoria</div><div class="memoryFlow"><span class="pill">p1</span><span class="bigArrow">→</span><div class="tinyObject">Punto<br>X=300<br>Y=200</div></div><p class="mini">El objeto existe aunque no aparezca en el mundo.</p></div><div class="quizBox"><b>Pregunta típica:</b><br><code>Punto p = new Punto(100,50);<br>p.setX(400);<br>p.getX();</code><p>Respuesta: <b>400</b>.</p></div></div>
+    <div class="summaryStrip">💡 Un Punto es una caja de datos: guarda X/Y y tiene métodos para leerlos o cambiarlos.</div>
+  </div>
+</div>
+<div class="studyExercise" id="s2e2">
+  <div class="studyHead"><span class="numTag">Ej. 2</span><h3>PruebaPunto: crear objetos y mostrar datos</h3><span class="objective">🎯 Probar que Punto funciona creando p1 y p2.</span></div>
+  <div class="studyBody">
+    <div class="goalGrid">
+      <div class="visualBox"><div class="visualTitle">1. ¿Qué hace este ejercicio?</div><div class="memoryFlow"><div class="tinyObject">p1<br>new Punto()<br>X=300<br>Y=200</div><div class="tinyObject">p2<br>new Punto(100,50)<br>X=100<br>Y=50</div></div><p>Esta clase sirve para comprobar los constructores y getters.</p></div>
+      <div class="visualBox miniGoal"><div class="visualTitle">Resultado que debes imaginar</div><p>Antes del código, piensa en el objeto y sus datos internos.</p><ul><li>Qué datos guarda.</li><li>Qué métodos permiten leerlos o cambiarlos.</li><li>Qué pasa cuando se ejecuta.</li></ul></div>
+      <div class="visualBox"><div class="visualTitle">Idea para la prueba</div><p>Si te preguntan por este ejercicio, normalmente debes reconocer <b>atributos</b>, <b>constructores</b>, <b>métodos</b> y el <b>resultado final</b>.</p></div>
+    </div>
+    <div class="processGrid">
+      <div class="stepPanel"><h4>2. Base / plantilla</h4><div class="inner"><pre><code>public class PruebaPunto
+{
+    public PruebaPunto()
+    {
+    }
+}</code></pre></div></div>
+      <div class="stepPanel red"><h4>3. Qué se elimina o cambia</h4><div class="inner"><div class="del">No se borra algo especial: se usa una clase de prueba para escribir instrucciones.</div></div></div>
+      <div class="stepPanel green"><h4>4. Qué se agrega</h4><div class="inner"><div class="add">🟢 Crear objetos <code>p1</code> y <code>p2</code>.</div><div class="add">🟢 Usar <code>getX()</code> y <code>getY()</code>.</div><div class="add">🟢 Mostrar resultados con <code>System.out.println()</code>.</div></div></div>
+    </div>
+    <div class="codeExplainWrap"><div class="codeExplainTitle">5. Código terminado y explicación al lado</div><div class="codeExplainGrid"><div><pre class="finalCode"><code>public class PruebaPunto {
+    public static void main(String[] args){
+        Punto p1 = new Punto();
+        Punto p2 = new Punto(100,50);
+
+        System.out.println("P1 = (" + p1.getX() + "," + p1.getY() + ")");
+        System.out.println("P2 = (" + p2.getX() + "," + p2.getY() + ")");
+    }
+}</code></pre></div><div class="explainRows"><div class="explainRow blue"><div class="explainCode">Punto p1 = new Punto();</div><div>Crea un objeto usando el constructor por defecto. Por eso p1 queda con X=300 e Y=200.</div></div><div class="explainRow blue"><div class="explainCode">Punto p2 = new Punto(100,50);</div><div>Crea otro objeto usando el constructor con parámetros. Por eso p2 queda con X=100 e Y=50.</div></div><div class="explainRow green"><div class="explainCode">p1.getX() / p1.getY()</div><div>Pide los valores guardados dentro de p1. Los getters entregan esos datos.</div></div><div class="explainRow orange"><div class="explainCode">System.out.println(...)</div><div>Muestra el texto en la consola. No dibuja nada en el mundo de Greenfoot.</div></div></div></div></div>
+    <div class="afterGrid"><div class="visualBox"><div class="visualTitle">Salida esperada</div><pre><code>P1 = (300,200)
+P2 = (100,50)</code></pre></div><div class="visualBox"><div class="visualTitle">Idea clave</div><p><code>p1</code> y <code>p2</code> son dos objetos distintos. Cambiar uno no cambia el otro.</p></div><div class="quizBox"><b>Pregunta típica:</b><br>¿Qué constructor usa <code>new Punto(100,50)</code>?<p>Respuesta: el constructor con parámetros.</p></div></div>
+    
+  </div>
+</div>
+<div class="studyExercise" id="s2e3">
+  <div class="studyHead"><span class="numTag">Ej. 3</span><h3>Abeja: atributos y constructores</h3><span class="objective">🎯 Crear un Actor que guarda edad y panal.</span></div>
+  <div class="studyBody">
+    <div class="goalGrid">
+      <div class="visualBox"><div class="visualTitle">1. ¿Qué hace este ejercicio?</div><div class="screenSmall"><span class="screenActor" style="left:70px;top:55px">🐝</span><span class="labelFloat" style="left:115px;top:50px">anios = 5<br>panal = "Panal 2"</span></div><p>La abeja sí aparece en Greenfoot porque hereda de <code>Actor</code>.</p></div>
+      <div class="visualBox miniGoal"><div class="visualTitle">Resultado que debes imaginar</div><p>Antes del código, piensa en el objeto y sus datos internos.</p><ul><li>Qué datos guarda.</li><li>Qué métodos permiten leerlos o cambiarlos.</li><li>Qué pasa cuando se ejecuta.</li></ul></div>
+      <div class="visualBox"><div class="visualTitle">Idea para la prueba</div><p>Si te preguntan por este ejercicio, normalmente debes reconocer <b>atributos</b>, <b>constructores</b>, <b>métodos</b> y el <b>resultado final</b>.</p></div>
+    </div>
+    <div class="processGrid">
+      <div class="stepPanel"><h4>2. Base / plantilla</h4><div class="inner"><pre><code>import greenfoot.*;
 
 public class Abeja extends Actor
 {
@@ -249,229 +307,387 @@ public class Abeja extends Actor
     {
         // Add your action code here.
     }
-}</code></pre></div><div class="box"><h3>Qué se agrega primero</h3><p>El ejercicio pide edad y panal. Esos son atributos y van dentro de la clase, antes de act().</p><pre><code>private int anios;
-private String panal;</code></pre><div class="lineExplain"><code>int anios</code><div>Guarda un número entero: 0, 1, 2, 5...</div></div><div class="lineExplain"><code>String panal</code><div>Guarda texto: "Panal 1", "Panal 2". En Java el texto va entre comillas.</div></div></div></div>
-<div class="grid2"><div class="box green"><h3>Constructor por defecto</h3><pre><code>public Abeja()
-{
+}</code></pre></div></div>
+      <div class="stepPanel red"><h4>3. Qué se elimina o cambia</h4><div class="inner"><div class="del">Se mantiene <code>act()</code>, pero el comentario de ejemplo se puede borrar si no se usa.</div></div></div>
+      <div class="stepPanel green"><h4>4. Qué se agrega</h4><div class="inner"><div class="add">🟢 Atributo <code>int anios</code>.</div><div class="add">🟢 Atributo <code>String panal</code>.</div><div class="add">🟢 Constructor vacío y constructor con parámetros.</div><div class="add">🟢 Getters y setters.</div></div></div>
+    </div>
+    <div class="codeExplainWrap"><div class="codeExplainTitle">5. Código terminado y explicación al lado</div><div class="codeExplainGrid"><div><pre class="finalCode"><code>import greenfoot.*;
+
+public class Abeja extends Actor {
+    private int anios;
+    private String panal;
+
+    public Abeja(){
+        anios = 0;
+        panal = "Panal 1";
+    }
+
+    public Abeja(int anios, String panal){
+        this.anios = anios;
+        this.panal = panal;
+    }
+
+    public int getAnios(){ return anios; }
+    public String getPanal(){ return panal; }
+    public void setAnios(int anios){ this.anios = anios; }
+    public void setPanal(String panal){ this.panal = panal; }
+
+    public void act(){ }
+}</code></pre></div><div class="explainRows"><div class="explainRow blue"><div class="explainCode">public class Abeja extends Actor</div><div>Declara una clase Abeja que hereda de Actor. Por eso se puede agregar al mundo de Greenfoot.</div></div><div class="explainRow green"><div class="explainCode">private int anios;
+private String panal;</div><div>Atributos internos. <code>anios</code> guarda un número y <code>panal</code> guarda texto entre comillas.</div></div><div class="explainRow orange"><div class="explainCode">public Abeja(){
     anios = 0;
     panal = "Panal 1";
-}</code></pre><p>Si haces clic derecho sobre la clase y eliges <span class="pill">new Abeja()</span>, la abeja se crea con esos valores.</p><div class="answer">Abeja creada<br>├─ anios = 0<br>└─ panal = Panal 1</div></div><div class="box orange"><h3>Constructor con parámetros</h3><pre><code>public Abeja(int anios, String panal)
-{
+}</div><div>Constructor por defecto. Se ejecuta al crear <code>new Abeja()</code> y deja valores iniciales.</div></div><div class="explainRow blue"><div class="explainCode">public Abeja(int anios, String panal){
     this.anios = anios;
     this.panal = panal;
-}</code></pre><p>Si eliges <span class="pill">new Abeja(int,String)</span>, Greenfoot pide datos.</p><table class="table"><tr><th>Campo</th><th>Ejemplo correcto</th></tr><tr><td>int anios</td><td>5</td></tr><tr><td>String panal</td><td>"Panal 2"</td></tr></table><div class="warn"><b>Ojo:</b> si escribes Panal 2 sin comillas, Java no lo entiende como texto.</div></div></div>
-<div class="box blue"><h3>Getters y setters de Abeja</h3><div class="lineExplain"><code>getAnios()</code><div>Devuelve la edad guardada. Si la abeja tiene 5 años, muestra 5.</div></div><div class="lineExplain"><code>getPanal()</code><div>Devuelve el nombre del panal. Si tiene "Panal 2", muestra Panal 2.</div></div><div class="lineExplain"><code>setAnios(8)</code><div>Cambia la edad de esa abeja a 8.</div></div><div class="lineExplain"><code>setPanal("Panal Norte")</code><div>Cambia el nombre del panal. El texto debe ir entre comillas.</div></div></div><div class="screen"><span class="worldtitle">PaisajeEjercicio3</span><span class="actor" style="left:65px;top:62px">🐝</span><span class="actor" style="left:94px;top:135px">🐝</span><span class="actor" style="left:206px;top:72px">🐝</span><span class="actor" style="left:268px;top:128px">🐝</span><span class="actor" style="left:305px;top:62px">🐝</span></div></div>
-
-
-<div class="box cyan"><h3>Cómo pensar este ejercicio desde cero</h3><div class="flow"><span class="bubble orange">Plantilla Actor</span><span class="arrow">→</span><span class="bubble orange">agrego atributos</span><span class="arrow">→</span><span class="bubble orange">agrego constructores</span><span class="arrow">→</span><span class="bubble green">compilo y pruebo</span></div><div class="lineExplain"><code>public class Abeja extends Actor</code><div>Como Abeja hereda de <b>Actor</b>, sí aparece debajo de Actor y se puede arrastrar al mundo.</div></div><div class="lineExplain"><code>new Abeja()</code><div>Greenfoot llama al constructor vacío. No pide datos y crea una abeja con valores iniciales.</div></div><div class="lineExplain"><code>new Abeja(5, "Panal 2")</code><div>Greenfoot llama al constructor con parámetros. El número 5 entra como <span class="pill">anios</span> y el texto "Panal 2" entra como <span class="pill">panal</span>.</div></div></div>
-<div class="box"><h3>Qué debería aparecer al hacer clic derecho</h3><table class="table"><tr><th>Dónde haces clic</th><th>Qué debería aparecer</th><th>Para qué sirve</th></tr><tr><td>Sobre la clase Abeja</td><td><span class="pill">new Abeja()</span><br><span class="pill">new Abeja(int,String)</span></td><td>Crear abejas con valores por defecto o personalizados.</td></tr><tr><td>Sobre una abeja en el mundo</td><td><span class="pill">getAnios()</span>, <span class="pill">getPanal()</span>, <span class="pill">setAnios(...)</span>, <span class="pill">setPanal(...)</span></td><td>Leer o modificar los datos internos de esa abeja.</td></tr></table></div>
-
-<div class="exercise" id="s2e4"><div class="exTitle"><span class="badge orange">Ej. 4</span><h3>Abeja: act(), movimiento, edad y figura</h3></div><div class="grid2"><div class="box orange"><h3>Qué cambia en act()</h3><pre><code>public void act()
+}</div><div>Constructor con parámetros. Si escribes <code>new Abeja(5,"Panal 2")</code>, guarda 5 y Panal 2.</div></div><div class="explainRow green"><div class="explainCode">getAnios() / getPanal()</div><div>Leen los datos guardados dentro de la abeja.</div></div><div class="explainRow orange"><div class="explainCode">setAnios(...) / setPanal(...)</div><div>Cambian los datos internos de esa abeja.</div></div></div></div></div>
+    <div class="afterGrid"><div class="visualBox"><div class="visualTitle">Crear objeto</div><div class="memoryFlow"><span class="pill">new Abeja(5,"Panal 2")</span><span class="bigArrow">→</span><div class="tinyObject">anios=5<br>panal=Panal 2</div></div></div><div class="visualBox"><div class="visualTitle">Error típico</div><p>❌ <code>new Abeja(5, Panal 2)</code></p><p>✅ <code>new Abeja(5, "Panal 2")</code></p><p>El texto usa comillas.</p></div><div class="quizBox"><b>Pregunta típica:</b><br>¿Qué tipo de dato es <code>panal</code>?<p>Respuesta: <b>String</b>.</p></div></div>
+    
+  </div>
+</div>
+<div class="studyExercise" id="s2e4">
+  <div class="studyHead"><span class="numTag">Ej. 4</span><h3>Abeja: act(), movimiento y edad</h3><span class="objective">🎯 Usar act() para mover/girar y un método para aumentar edad.</span></div>
+  <div class="studyBody">
+    <div class="goalGrid">
+      <div class="visualBox"><div class="visualTitle">1. ¿Qué hace este ejercicio?</div><div class="screenSmall"><div class="pathSq" style="left:70px;top:25px"></div><span class="screenActor" style="left:60px;top:18px">🐝</span><span class="screenActor" style="left:165px;top:18px;transform:rotate(90deg)">🐝</span><span class="screenActor" style="left:165px;top:125px;transform:rotate(180deg)">🐝</span></div><p>Al repetir <code>move(200)</code> y <code>turn(-90)</code>, la abeja forma un cuadrado.</p></div>
+      <div class="visualBox miniGoal"><div class="visualTitle">Resultado que debes imaginar</div><p>Antes del código, piensa en el objeto y sus datos internos.</p><ul><li>Qué datos guarda.</li><li>Qué métodos permiten leerlos o cambiarlos.</li><li>Qué pasa cuando se ejecuta.</li></ul></div>
+      <div class="visualBox"><div class="visualTitle">Idea para la prueba</div><p>Si te preguntan por este ejercicio, normalmente debes reconocer <b>atributos</b>, <b>constructores</b>, <b>métodos</b> y el <b>resultado final</b>.</p></div>
+    </div>
+    <div class="processGrid">
+      <div class="stepPanel"><h4>2. Base / plantilla</h4><div class="inner"><pre><code>public void act()
 {
+    // Add your action code here.
+}</code></pre></div></div>
+      <div class="stepPanel red"><h4>3. Qué se elimina o cambia</h4><div class="inner"><div class="del">Se borra el comentario de ejemplo dentro de <code>act()</code>.</div></div></div>
+      <div class="stepPanel green"><h4>4. Qué se agrega</h4><div class="inner"><div class="add">🟢 <code>move(200)</code> para avanzar.</div><div class="add">🟢 <code>turn(-90)</code> para girar.</div><div class="add">🟢 <code>aumentarAnios()</code> para sumar 1.</div><div class="add">🟢 <code>obtenerDatos()</code> para retornar un mensaje.</div></div></div>
+    </div>
+    <div class="codeExplainWrap"><div class="codeExplainTitle">5. Código terminado y explicación al lado</div><div class="codeExplainGrid"><div><pre class="finalCode"><code>public void act(){
     move(200);
     turn(-90);
-}</code></pre><div class="lineExplain"><code>move(200)</code><div>La abeja avanza 200 lugares en la dirección que mira.</div></div><div class="lineExplain"><code>turn(-90)</code><div>Gira 90 grados en sentido contrario al reloj. El signo negativo cambia el sentido.</div></div></div><div class="screen"><span class="worldtitle">Cuadrado</span><div class="pathSq"></div><span class="actor" style="left:83px;top:43px">🐝</span><span class="actor" style="left:190px;top:43px;transform:rotate(90deg)">🐝</span><span class="actor" style="left:190px;top:150px;transform:rotate(180deg)">🐝</span><span class="actor" style="left:83px;top:150px;transform:rotate(270deg)">🐝</span></div></div><div class="grid2"><div class="box green"><h3>Aumentar edad</h3><pre><code>public void aumentarAnios()
-{
+}
+
+public void aumentarAnios(){
     anios++;
-}</code></pre><div class="lineExplain"><code>anios++;</code><div>Es una forma corta de decir: anios = anios + 1. Si tenía 5, pasa a 6.</div></div></div><div class="box"><h3>Mostrar datos</h3><pre><code>public String obtenerDatos()
-{
+}
+
+public String obtenerDatos(){
     return "Panal: " + panal + " Edad: " + anios;
-}</code></pre><p>Devuelve un texto con el panal y edad actual.</p></div></div><div class="answer"><b>Figura:</b> cuadrado, porque 360 ÷ 90 = 4 lados.</div></div>
+}</code></pre></div><div class="explainRows"><div class="explainRow blue"><div class="explainCode">public void act(){
+    move(200);
+    turn(-90);
+}</div><div><code>act()</code> se ejecuta con Act o Run. Primero avanza 200 y luego gira -90 grados.</div></div><div class="explainRow green"><div class="explainCode">anios++;</div><div>Aumenta la edad en 1. Es lo mismo que escribir <code>anios = anios + 1</code>.</div></div><div class="explainRow orange"><div class="explainCode">public String obtenerDatos(){
+    return "Panal: " + panal + " Edad: " + anios;
+}</div><div>Devuelve un texto con los datos actuales. Usa <code>return</code> porque el método entrega una respuesta.</div></div></div></div></div>
+    <div class="afterGrid"><div class="visualBox"><div class="visualTitle">Ejecución</div><p><code>Act</code> una vez: avanza y gira.</p><p><code>Run</code>: repite act() muchas veces.</p></div><div class="visualBox"><div class="visualTitle">Edad</div><div class="memoryFlow"><div class="tinyObject">anios=5</div><span class="bigArrow">anios++</span><div class="tinyObject">anios=6</div></div></div><div class="quizBox"><b>Pregunta típica:</b><br>¿Qué figura se forma si gira 90°?<p>Respuesta: un cuadrado.</p></div></div>
+    
+  </div>
+</div>
+<div class="studyExercise" id="s2e5">
+  <div class="studyHead"><span class="numTag">Ej. 5</span><h3>Edificio: cálculo y análisis</h3><span class="objective">🎯 Guardar datos de un edificio y calcular departamentos.</span></div>
+  <div class="studyBody">
+    <div class="goalGrid">
+      <div class="visualBox"><div class="visualTitle">1. ¿Qué hace este ejercicio?</div><div class="building"><div class="window"></div><div class="window"></div><div class="window"></div><div class="window"></div><div class="window"></div><div class="window"></div><div class="window"></div><div class="window"></div><div class="window"></div></div><p>Si hay 10 pisos y 4 departamentos por piso: 10 × 4 = 40.</p></div>
+      <div class="visualBox miniGoal"><div class="visualTitle">Resultado que debes imaginar</div><p>Antes del código, piensa en el objeto y sus datos internos.</p><ul><li>Qué datos guarda.</li><li>Qué métodos permiten leerlos o cambiarlos.</li><li>Qué pasa cuando se ejecuta.</li></ul></div>
+      <div class="visualBox"><div class="visualTitle">Idea para la prueba</div><p>Si te preguntan por este ejercicio, normalmente debes reconocer <b>atributos</b>, <b>constructores</b>, <b>métodos</b> y el <b>resultado final</b>.</p></div>
+    </div>
+    <div class="processGrid">
+      <div class="stepPanel"><h4>2. Base / plantilla</h4><div class="inner"><pre><code>public class Edificio
+{
+}</code></pre></div></div>
+      <div class="stepPanel red"><h4>3. Qué se elimina o cambia</h4><div class="inner"><div class="del">No hay método de ejemplo necesario. Se construye la clase desde cero.</div></div></div>
+      <div class="stepPanel green"><h4>4. Qué se agrega</h4><div class="inner"><div class="add">🟢 Atributos: pisos, departamentosPorPiso, constructora, habitable.</div><div class="add">🟢 Constructor con todos los datos.</div><div class="add">🟢 Método <code>calcularDepartamentos()</code>.</div><div class="add">🟢 Método <code>analizar()</code>.</div></div></div>
+    </div>
+    <div class="codeExplainWrap"><div class="codeExplainTitle">5. Código terminado y explicación al lado</div><div class="codeExplainGrid"><div><pre class="finalCode"><code>public class Edificio {
+    private int pisos;
+    private int departamentosPorPiso;
+    private String constructora;
+    private boolean habitable;
 
+    public Edificio(int pisos, int departamentosPorPiso, String constructora, boolean habitable){
+        this.pisos = pisos;
+        this.departamentosPorPiso = departamentosPorPiso;
+        this.constructora = constructora;
+        this.habitable = habitable;
+    }
 
-<div class="box cyan"><h3>Lectura visual del movimiento</h3><div class="grid2"><div class="box"><h4>Una llamada a act()</h4><div class="flow"><span class="bubble orange">🐝 mira →</span><span class="arrow">move(200)</span><span class="bubble green">avanza</span><span class="arrow">turn(-90)</span><span class="bubble green">queda mirando ↑</span></div></div><div class="box"><h4>Cuatro llamadas a act()</h4><p>Como siempre avanza lo mismo y gira 90°, después de cuatro lados vuelve a cerrar la figura.</p><div class="answer">360 ÷ 90 = 4 lados → cuadrado.</div></div></div><div class="lineExplain"><code>public void act()</code><div>Es el método que Greenfoot ejecuta cuando presionas <span class="kbd">Act</span> una vez o <span class="kbd">Run</span> continuamente.</div></div><div class="lineExplain"><code>return "Panal: " + panal + " Edad: " + anios;</code><div>Une texto con los valores guardados. Si panal es "Panal 2" y anios es 5, devuelve un mensaje con esos datos.</div></div></div>
+    public int calcularDepartamentos(){
+        return pisos * departamentosPorPiso;
+    }
 
-<div class="exercise" id="s2e5"><div class="exTitle"><span class="badge orange">Ej. 5</span><h3>Edificio: atributos, cálculo y analizar()</h3></div><div class="grid2"><div class="box orange"><h3>Atributos</h3><pre><code>private int pisos;
+    public String analizar(){
+        return "Pisos: " + pisos +
+               " Departamentos por piso: " + departamentosPorPiso +
+               " Total: " + calcularDepartamentos();
+    }
+}</code></pre></div><div class="explainRows"><div class="explainRow green"><div class="explainCode">private int pisos;
 private int departamentosPorPiso;
 private String constructora;
-private boolean habitable;</code></pre><div class="lineExplain"><code>int pisos</code><div>Número entero: cantidad de pisos.</div></div><div class="lineExplain"><code>int departamentosPorPiso</code><div>Número entero: cuántos departamentos hay por piso.</div></div><div class="lineExplain"><code>String constructora</code><div>Texto: nombre de la empresa.</div></div><div class="lineExplain"><code>boolean habitable</code><div>Dato verdadero/falso: true o false.</div></div></div><div class="box green"><h3>Calcular total</h3><pre><code>public int calcularDepartamentos()
-{
-    return pisos * departamentosPorPiso;
-}</code></pre><p>Multiplica pisos por departamentos por piso.</p><div class="answer">Si pisos=10 y departamentosPorPiso=4, total=40.</div></div></div><div class="box blue"><h3>analizar()</h3><pre><code>public String analizar()
-{
-    return "Pisos: " + pisos +
-           " Departamentos por piso: " + departamentosPorPiso +
-           " Total: " + calcularDepartamentos();
-}</code></pre><div class="lineExplain"><code>public String analizar()</code><div>El método devuelve texto. Por eso usa String.</div></div><div class="lineExplain"><code>calcularDepartamentos()</code><div>Reutiliza el método anterior en vez de volver a escribir la multiplicación.</div></div></div></div>
-
-
-<div class="box cyan"><h3>Ejemplo completo para entender Edificio</h3><div class="grid2"><div class="box"><h4>Datos guardados</h4><div class="answer">Edificio<br>├─ pisos = 10<br>├─ departamentosPorPiso = 4<br>├─ constructora = "ABC"<br>└─ habitable = true</div></div><div class="box"><h4>Cálculo</h4><div class="flow"><span class="bubble orange">10 pisos</span><span class="arrow">×</span><span class="bubble orange">4 deptos</span><span class="arrow">=</span><span class="bubble green">40 total</span></div></div></div><div class="lineExplain"><code>boolean habitable</code><div>Un boolean solo acepta dos valores: <span class="pill">true</span> o <span class="pill">false</span>. Sirve para preguntas de sí/no.</div></div><div class="lineExplain"><code>return pisos * departamentosPorPiso;</code><div>El método no muestra el cálculo en pantalla: lo <b>devuelve</b>. Otro método, como <span class="pill">analizar()</span>, puede usar ese resultado.</div></div><div class="lineExplain"><code>analizar()</code><div>Sirve para juntar la información importante en un solo mensaje fácil de revisar con clic derecho.</div></div></div>
-<div class="box cyan"><h3>Dibujo: pisos y departamentos</h3>
-<div class="grid2">
-  <div class="visualScene">
-    <div class="building">
-      <div class="window"></div><div class="window"></div><div class="window"></div>
-      <div class="window"></div><div class="window"></div><div class="window"></div>
-      <div class="window"></div><div class="window"></div><div class="window"></div>
+private boolean habitable;</div><div>Datos internos del edificio. <code>boolean</code> solo puede ser true o false.</div></div><div class="explainRow blue"><div class="explainCode">public Edificio(...)</div><div>Constructor con parámetros. Obliga a entregar los datos al crear el edificio.</div></div><div class="explainRow orange"><div class="explainCode">return pisos * departamentosPorPiso;</div><div>Calcula el total. No imprime: devuelve el resultado para que otro método lo use.</div></div><div class="explainRow purple"><div class="explainCode">return "Pisos: " + pisos + ...</div><div>Arma un mensaje de análisis y reutiliza <code>calcularDepartamentos()</code>.</div></div></div></div></div>
+    <div class="afterGrid"><div class="visualBox"><div class="visualTitle">Cálculo</div><div class="memoryFlow"><div class="tinyObject">10 pisos</div><span class="bigArrow">×</span><div class="tinyObject">4 deptos</div><span class="bigArrow">=</span><div class="tinyObject">40</div></div></div><div class="visualBox"><div class="visualTitle">Boolean</div><p><code>habitable = true</code> significa que sí se puede habitar.</p><p><code>habitable = false</code> significa que no.</p></div><div class="quizBox"><b>Pregunta típica:</b><br>Si pisos=8 y deptos=3, ¿total?<p>Respuesta: <b>24</b>.</p></div></div>
+    
+  </div>
+</div>
+<div class="studyExercise" id="s2e6">
+  <div class="studyHead"><span class="numTag">Ej. 6</span><h3>Carro: estado y gasolina</h3><span class="objective">🎯 Entender que un método puede mover y cambiar un atributo.</span></div>
+  <div class="studyBody">
+    <div class="goalGrid">
+      <div class="visualBox"><div class="visualTitle">1. ¿Qué hace este ejercicio?</div><div class="screenSmall"><span class="screenActor" style="left:35px;top:55px">🚗</span><div class="miniPath" style="left:82px;top:78px;width:150px"></div><span class="screenActor" style="left:240px;top:55px">🚗</span></div><p>Al avanzar, el carro se mueve y pierde gasolina.</p><div class="fuelMini"><span style="width:90%"></span></div></div>
+      <div class="visualBox miniGoal"><div class="visualTitle">Resultado que debes imaginar</div><p>Antes del código, piensa en el objeto y sus datos internos.</p><ul><li>Qué datos guarda.</li><li>Qué métodos permiten leerlos o cambiarlos.</li><li>Qué pasa cuando se ejecuta.</li></ul></div>
+      <div class="visualBox"><div class="visualTitle">Idea para la prueba</div><p>Si te preguntan por este ejercicio, normalmente debes reconocer <b>atributos</b>, <b>constructores</b>, <b>métodos</b> y el <b>resultado final</b>.</p></div>
     </div>
-  </div>
-  <div class="box">
-    <p>Si cada piso tiene 3 departamentos y hay 3 pisos:</p>
-    <div class="flow"><span class="bubble orange">3 pisos</span><span class="arrow">×</span><span class="bubble orange">3 deptos</span><span class="arrow">=</span><span class="bubble green">9 total</span></div>
-    <p>El método <span class="pill">calcularDepartamentos()</span> hace ese cálculo.</p>
-  </div>
-</div></div>
+    <div class="processGrid">
+      <div class="stepPanel"><h4>2. Base / plantilla</h4><div class="inner"><pre><code>import greenfoot.*;
 
-
-<div class="exercise" id="s2e6"><div class="exTitle"><span class="badge orange">Ej. 6</span><h3>Carro: estado, avanzar() y gasolina</h3></div><div class="grid2"><div class="box orange"><h3>Atributos y constructor</h3><pre><code>private double gasolina;
-private String marca;
-private String categoria;
-
-public Carro()
+public class Carro extends Actor
 {
+    public void act()
+    {
+    }
+}</code></pre></div></div>
+      <div class="stepPanel red"><h4>3. Qué se elimina o cambia</h4><div class="inner"><div class="del">Se borra el comentario de ejemplo de <code>act()</code>.</div></div></div>
+      <div class="stepPanel green"><h4>4. Qué se agrega</h4><div class="inner"><div class="add">🟢 Atributos gasolina, marca y categoria.</div><div class="add">🟢 Constructor por defecto con gasolina=10.</div><div class="add">🟢 Método <code>avanzar()</code>.</div><div class="add">🟢 <code>act()</code> llama a avanzar.</div></div></div>
+    </div>
+    <div class="codeExplainWrap"><div class="codeExplainTitle">5. Código terminado y explicación al lado</div><div class="codeExplainGrid"><div><pre class="finalCode"><code>import greenfoot.*;
+
+public class Carro extends Actor {
+    private double gasolina;
+    private String marca;
+    private String categoria;
+
+    public Carro(){
+        gasolina = 10;
+        marca = "Sin marca";
+        categoria = "C";
+    }
+
+    public void avanzar(){
+        move(20);
+        gasolina = gasolina - 0.1;
+    }
+
+    public void act(){
+        avanzar();
+    }
+}</code></pre></div><div class="explainRows"><div class="explainRow green"><div class="explainCode">private double gasolina;
+private String marca;
+private String categoria;</div><div>Atributos internos del carro. <code>double</code> permite usar decimales como 9.9.</div></div><div class="explainRow orange"><div class="explainCode">public Carro(){
     gasolina = 10;
     marca = "Sin marca";
     categoria = "C";
-}</code></pre><p>Cada carro nace con 10 litros, sin marca y categoría C.</p></div><div class="box green"><h3>Método avanzar()</h3><pre><code>public void avanzar()
-{
+}</div><div>Constructor por defecto. Cada carro nuevo parte con esos valores.</div></div><div class="explainRow blue"><div class="explainCode">public void avanzar(){
     move(20);
     gasolina = gasolina - 0.1;
-}</code></pre><div class="lineExplain"><code>move(20)</code><div>Mueve el carro 20 lugares hacia adelante.</div></div><div class="lineExplain"><code>gasolina = gasolina - 0.1;</code><div>Actualiza el estado del carro. Si tenía 10, queda 9.9; si avanza 5 veces, queda 9.5.</div></div></div></div><div class="box blue"><h3>act()</h3><pre><code>public void act()
-{
+}</div><div>Mueve el carro y después actualiza su estado interno restando gasolina.</div></div><div class="explainRow purple"><div class="explainCode">public void act(){
     avanzar();
-}</code></pre><p>Cuando presionas <span class="kbd">Act</span> o <span class="kbd">Run</span>, Greenfoot llama a act(). Como dentro de act() está avanzar(), el carro se mueve y consume gasolina.</p></div><div class="answer"><b>Respuesta:</b> el carro que se movió tendrá menos gasolina que el que no se movió.</div></div>
-
-
-<div class="box cyan"><h3>Cómo cambia el estado del Carro</h3><div class="grid3"><div class="box"><h4>Antes</h4><div class="answer">gasolina = 10.0</div></div><div class="box"><h4>Después de 1 avance</h4><div class="answer">10.0 - 0.1 = 9.9</div></div><div class="box"><h4>Después de 5 avances</h4><div class="answer">9.5 litros</div></div></div><div class="lineExplain"><code>public void avanzar()</code><div><span class="pill">void</span> significa que el método no devuelve un dato. Solo realiza una acción: mover y descontar gasolina.</div></div><div class="lineExplain"><code>gasolina = gasolina - 0.1;</code><div>La variable se actualiza a sí misma. Toma el valor anterior y le resta 0.1.</div></div><div class="lineExplain"><code>public void act(){ avanzar(); }</code><div>Act no tiene toda la lógica escrita dentro. Solo llama al método avanzar(), para mantener el código más ordenado.</div></div></div>
-<div class="box cyan"><h3>Dibujo: avanzar consume gasolina</h3>
-<div class="grid2">
-  <div class="visualScene">
-    <span class="actor" style="left:40px;top:70px">🚗</span>
-    <div class="moveTrail" style="left:85px;top:93px;width:160px"></div>
-    <span class="actor" style="left:245px;top:70px">🚗</span>
-    <span class="labelFloat" style="left:110px;top:105px">move(20)</span>
+}</div><div>Cuando presionas Act o Run, Greenfoot ejecuta act(), y act() llama a avanzar().</div></div></div></div></div>
+    <div class="afterGrid"><div class="visualBox"><div class="visualTitle">Gasolina</div><p>Antes:</p><div class="fuelMini"><span style="width:100%"></span></div><p>Después de avanzar:</p><div class="fuelMini"><span style="width:80%"></span></div></div><div class="visualBox"><div class="visualTitle">Paso a paso</div><p>1. <code>move(20)</code> mueve.</p><p>2. <code>gasolina = gasolina - 0.1</code> descuenta.</p></div><div class="quizBox"><b>Pregunta típica:</b><br>Si gasolina=10 y avanza 5 veces, ¿cuánto queda?<p>Respuesta: <b>9.5</b>.</p></div></div>
+    
   </div>
-  <div class="box">
-    <p>Gasolina antes:</p><div class="fuelbar"><span style="width:100%"></span></div>
-    <p>Después de avanzar varias veces:</p><div class="fuelbar"><span style="width:65%"></span></div>
-  </div>
-</div></div>
-
-
-<div class="exercise" id="s2e7"><div class="exTitle"><span class="badge orange">Ej. 7</span><h3>Cohete: avance y ángulo de giro</h3></div><div class="grid2"><div class="box orange"><h3>Atributos y constructores</h3><pre><code>private int avance;
-private int anguloGiro;
-
-public Cohete()
-{
-    avance = 0;
-    anguloGiro = 0;
-}
-
-public Cohete(int avance, int anguloGiro)
-{
-    this.avance = avance;
-    this.anguloGiro = anguloGiro;
-}</code></pre><p>El constructor por defecto deja ambos en 0. El otro permite definir el avance y el giro.</p></div><div class="box green"><h3>mover(), girar() y act()</h3><pre><code>public void mover()
-{
-    move(avance);
-}
-
-public void girar()
-{
-    turn(anguloGiro);
-}
-
-public void act()
-{
-    mover();
-    girar();
-}</code></pre><div class="lineExplain"><code>move(avance)</code><div>Avanza usando el número guardado en el atributo avance.</div></div><div class="lineExplain"><code>turn(anguloGiro)</code><div>Gira usando el número guardado en anguloGiro.</div></div></div></div><div class="grid2"><div class="answer"><b>Cohete 1:</b> avance=200, giro=60°. Forma hexágono porque 360 ÷ 60 = 6.</div><div class="screen"><span class="worldtitle">Hexágono</span><div class="hex"></div><span class="actor" style="left:134px;top:72px">🚀</span></div></div></div>
-
-
-<div class="box cyan"><h3>Cohete: por qué usa atributos</h3><p>El cohete no tiene un número fijo escrito dentro de <span class="pill">move()</span> o <span class="pill">turn()</span>. Usa atributos para que cada cohete pueda comportarse distinto.</p><div class="grid2"><div class="box"><h4>Cohete A</h4><div class="answer">avance = 200<br>anguloGiro = 60</div></div><div class="box"><h4>Cohete B</h4><div class="answer">avance = 100<br>anguloGiro = -108</div></div></div><div class="lineExplain"><code>move(avance);</code><div>No significa avanzar siempre 200. Significa avanzar lo que tenga guardado el atributo <span class="pill">avance</span>.</div></div><div class="lineExplain"><code>turn(anguloGiro);</code><div>Gira según el valor guardado. Si es positivo, gira en sentido horario; si es negativo, en sentido contrario.</div></div><div class="lineExplain"><code>mover(); girar();</code><div>Greenfoot ejecuta primero el avance y después el giro en cada llamada de <span class="pill">act()</span>.</div></div></div>
-<div class="box cyan"><h3>Dibujo: el patrón del cohete</h3>
-<div class="flow"><span class="bubble orange">avanza</span><span class="arrow">→</span><span class="bubble orange">gira</span><span class="arrow">→</span><span class="bubble orange">avanza</span><span class="arrow">→</span><span class="bubble orange">gira</span></div>
-<div class="answer">Si gira 60°: 360 ÷ 60 = 6 lados → hexágono.</div>
-<p class="mini">La figura aparece porque el mismo patrón se repite muchas veces al presionar Run.</p>
 </div>
+<div class="studyExercise" id="s2e7">
+  <div class="studyHead"><span class="numTag">Ej. 7</span><h3>Cohete: avance y giro</h3><span class="objective">🎯 Combinar movimiento y rotación usando atributos.</span></div>
+  <div class="studyBody">
+    <div class="goalGrid">
+      <div class="visualBox"><div class="visualTitle">1. ¿Qué hace este ejercicio?</div><div class="screenSmall"><span class="screenActor" style="left:40px;top:80px">🚀</span><div class="miniPath" style="left:82px;top:103px;width:120px;transform:rotate(25deg);transform-origin:left"></div><span class="screenActor" style="left:205px;top:35px;transform:rotate(60deg)">🚀</span></div><p>El cohete avanza según <code>avance</code> y gira según <code>anguloGiro</code>.</p></div>
+      <div class="visualBox miniGoal"><div class="visualTitle">Resultado que debes imaginar</div><p>Antes del código, piensa en el objeto y sus datos internos.</p><ul><li>Qué datos guarda.</li><li>Qué métodos permiten leerlos o cambiarlos.</li><li>Qué pasa cuando se ejecuta.</li></ul></div>
+      <div class="visualBox"><div class="visualTitle">Idea para la prueba</div><p>Si te preguntan por este ejercicio, normalmente debes reconocer <b>atributos</b>, <b>constructores</b>, <b>métodos</b> y el <b>resultado final</b>.</p></div>
+    </div>
+    <div class="processGrid">
+      <div class="stepPanel"><h4>2. Base / plantilla</h4><div class="inner"><pre><code>import greenfoot.*;
 
-
-<div class="exercise" id="s2e8"><div class="exTitle"><span class="badge orange">Ej. 8</span><h3>Meteorito: métodos con parámetros</h3></div><div class="grid2"><div class="box orange"><h3>No tiene atributos</h3><p>El ejercicio dice que Meteorito no debe guardar datos. Solo necesita métodos que reciban valores cuando se ejecutan.</p><pre><code>public void avanzarDerecha(int cantidad)
+public class Cohete extends Actor
 {
-    setLocation(getX() + cantidad, getY());
-}</code></pre><div class="lineExplain"><code>getX() + cantidad</code><div>Toma la X actual y le suma la cantidad indicada. Así se mueve a la derecha.</div></div></div><div class="box green"><h3>Girar y retroceder</h3><pre><code>public void girar()
-{
-    turn(180);
-}
+    public void act()
+    {
+    }
+}</code></pre></div></div>
+      <div class="stepPanel red"><h4>3. Qué se elimina o cambia</h4><div class="inner"><div class="del">Se borra el comentario de ejemplo dentro de act().</div></div></div>
+      <div class="stepPanel green"><h4>4. Qué se agrega</h4><div class="inner"><div class="add">🟢 Atributos avance y anguloGiro.</div><div class="add">🟢 Constructores.</div><div class="add">🟢 Métodos <code>mover()</code> y <code>girar()</code>.</div><div class="add">🟢 <code>act()</code> ejecuta ambos.</div></div></div>
+    </div>
+    <div class="codeExplainWrap"><div class="codeExplainTitle">5. Código terminado y explicación al lado</div><div class="codeExplainGrid"><div><pre class="finalCode"><code>import greenfoot.*;
 
-public void retrocederIzquierda(int cantidad)
-{
-    setLocation(getX() - cantidad, getY());
-}</code></pre><div class="lineExplain"><code>turn(180)</code><div>Da media vuelta.</div></div><div class="lineExplain"><code>getX() - cantidad</code><div>Resta a la X actual, por eso se mueve a la izquierda.</div></div></div></div><div class="box blue"><h3>act()</h3><pre><code>public void act()
-{
-    avanzarDerecha(20);
-    girar();
-    retrocederIzquierda(20);
-}</code></pre><p>Cada vez que se ejecuta Act, el meteorito hace esas tres acciones en orden.</p></div><div class="answer"><b>Cohete con giro 120°:</b> forma triángulo porque 360 ÷ 120 = 3.</div></div>
+public class Cohete extends Actor {
+    private int avance;
+    private int anguloGiro;
 
+    public Cohete(){
+        avance = 0;
+        anguloGiro = 0;
+    }
 
-<div class="box cyan"><h3>Meteorito: diferencia entre atributo y parámetro</h3><div class="grid2"><div class="box"><h4>Atributo</h4><p>Se guarda dentro del objeto y permanece.</p><div class="answer">Ejemplo: gasolina del carro.</div></div><div class="box"><h4>Parámetro</h4><p>Se entrega al método solo cuando se usa.</p><div class="answer">Ejemplo: cantidad en avanzarDerecha(20).</div></div></div><div class="lineExplain"><code>avanzarDerecha(int cantidad)</code><div>El método recibe un número temporal llamado <span class="pill">cantidad</span>. Ese número indica cuánto avanzar.</div></div><div class="lineExplain"><code>setLocation(getX() + cantidad, getY());</code><div>La X cambia porque se suma cantidad. La Y queda igual porque se usa simplemente <span class="pill">getY()</span>.</div></div><div class="lineExplain"><code>retrocederIzquierda(int cantidad)</code><div>Funciona parecido, pero resta la cantidad a la X. Por eso se mueve hacia la izquierda.</div></div></div>
-<div class="box cyan"><h3>Dibujo: avanzar y retroceder con X</h3>
-<div class="visualScene">
-  <span class="actor" style="left:70px;top:72px">☄️</span>
-  <div class="moveTrail" style="left:115px;top:96px;width:180px"></div>
-  <span class="actor" style="left:300px;top:72px">☄️</span>
-  <span class="labelFloat" style="left:125px;top:110px">getX() + cantidad</span>
-  <span class="labelFloat" style="left:180px;top:42px">luego gira 180° y vuelve</span>
-</div></div>
+    public Cohete(int avance, int anguloGiro){
+        this.avance = avance;
+        this.anguloGiro = anguloGiro;
+    }
 
+    public void mover(){
+        move(avance);
+    }
 
-<div class="exercise" id="s2e9"><div class="exTitle"><span class="badge orange">Ej. 9</span><h3>Estrella: girar y contar movimientos</h3></div><div class="grid2"><div class="box orange"><h3>Atributos</h3><pre><code>private int gradosGiro;
-private int cantidadMovimientos;</code></pre><div class="lineExplain"><code>gradosGiro</code><div>Guarda cuánto debe girar la estrella.</div></div><div class="lineExplain"><code>cantidadMovimientos</code><div>Cuenta cuántas veces se ha ejecutado el cambio.</div></div></div><div class="box green"><h3>cambiar()</h3><pre><code>public void cambiar()
-{
-    turn(gradosGiro);
-    cantidadMovimientos++;
-}</code></pre><div class="lineExplain"><code>turn(gradosGiro)</code><div>Gira según el valor guardado en el atributo.</div></div><div class="lineExplain"><code>cantidadMovimientos++</code><div>Aumenta el contador en 1. Si era 0, pasa a 1; luego 2, 3...</div></div></div></div><div class="box blue"><h3>Mensaje</h3><pre><code>public String mostrarDatos()
-{
-    return "Giro: " + gradosGiro +
-           " Movimientos: " + cantidadMovimientos;
-}</code></pre><p>Devuelve un texto para comprobar los valores del objeto.</p></div><div class="answer"><b>Respuesta:</b> al presionar Act varias veces, la estrella gira y aumenta su contador.</div></div>
+    public void girar(){
+        turn(anguloGiro);
+    }
 
-
-<div class="box cyan"><h3>Estrella: entender el contador</h3><p>El atributo <span class="pill">cantidadMovimientos</span> funciona como una cuenta de cuántas veces la estrella ha cambiado.</p><div class="flow"><span class="bubble orange">0</span><span class="arrow">cambiar()</span><span class="bubble green">1</span><span class="arrow">cambiar()</span><span class="bubble green">2</span><span class="arrow">cambiar()</span><span class="bubble green">3</span></div><div class="lineExplain"><code>cantidadMovimientos++;</code><div>Es una abreviación de <span class="pill">cantidadMovimientos = cantidadMovimientos + 1;</span>.</div></div><div class="lineExplain"><code>turn(gradosGiro);</code><div>La estrella gira según el valor guardado en el atributo. Si gradosGiro = 45, cada Act gira 45° más.</div></div><div class="lineExplain"><code>mostrarDatos()</code><div>Sirve para verificar por clic derecho cuánto gira y cuántos movimientos lleva acumulados.</div></div></div>
-<div class="box cyan"><h3>Dibujo: contador de movimientos</h3>
-<div class="counterDots"><span>0</span>→<span>1</span>→<span>2</span>→<span>3</span></div>
-<p>Cada vez que se ejecuta <span class="pill">cambiar()</span>, la estrella gira y el contador sube en 1.</p>
-<div class="visualScene" style="min-height:130px">
-  <span class="actor" style="left:80px;top:45px">⭐</span>
-  <span class="actor" style="left:180px;top:45px;transform:rotate(45deg)">⭐</span>
-  <span class="actor" style="left:280px;top:45px;transform:rotate(90deg)">⭐</span>
-</div></div>
-
-
-<div class="exercise" id="s2e10"><div class="exTitle"><span class="badge orange">Ej. 10</span><h3>Langosta: movimientoX y movimientoY</h3></div><div class="grid2"><div class="box orange"><h3>Atributos y constructor</h3><pre><code>private int movimientoX;
-private int movimientoY;
-
-public Langosta(int movimientoX, int movimientoY)
-{
-    this.movimientoX = movimientoX;
-    this.movimientoY = movimientoY;
-}</code></pre><p>La langosta guarda cuánto se moverá en X y cuánto en Y.</p></div><div class="box green"><h3>desplazar()</h3><pre><code>public void desplazar()
-{
-    setLocation(getX() + movimientoX,
-                getY() + movimientoY);
-}</code></pre><div class="lineExplain"><code>getX() + movimientoX</code><div>Toma la posición horizontal actual y la cambia según movimientoX.</div></div><div class="lineExplain"><code>getY() + movimientoY</code><div>Toma la posición vertical actual y la cambia según movimientoY.</div></div></div></div><div class="grid2"><div class="box blue"><h3>Ejemplo visual</h3><p>Si está en (100,100) y tiene movimientoX=20, movimientoY=-10:</p><div class="flow"><span class="bubble orange">(100,100)</span><span class="arrow">→</span><span class="bubble green">(120,90)</span></div><p>En Greenfoot, Y disminuye cuando sube y aumenta cuando baja.</p></div><div class="screen"><span class="worldtitle">Movimiento X/Y</span><span class="actor" style="left:56px;top:45px">🦞</span><span class="actor" style="left:220px;top:46px">🦞</span><span class="actor" style="left:95px;top:136px">🦞</span><span class="actor" style="left:260px;top:138px">🦞</span></div></div><div class="answer"><b>Respuesta:</b> al presionar Run, cada langosta se mueve continuamente según sus valores X e Y.</div></div>
-
-<div class="box cyan"><h3>Langosta: traducir setLocation paso a paso</h3><p>Esta es una de las líneas más importantes de la Semana 2 porque combina coordenadas actuales con movimiento.</p><div class="grid2"><div class="box"><h4>Datos iniciales</h4><div class="answer">getX() = 100<br>getY() = 100<br>movimientoX = 20<br>movimientoY = -10</div></div><div class="box"><h4>Cálculo nuevo</h4><div class="answer">Nueva X = 100 + 20 = 120<br>Nueva Y = 100 + (-10) = 90</div></div></div><div class="lineExplain"><code>getX()</code><div>Lee la posición horizontal actual de la langosta.</div></div><div class="lineExplain"><code>getY()</code><div>Lee la posición vertical actual de la langosta.</div></div><div class="lineExplain"><code>setLocation(nuevaX, nuevaY)</code><div>Manda la langosta a la nueva posición calculada. Si esto está dentro de act(), se repite mientras presionas Run.</div></div><div class="warn"><b>Ojo con Greenfoot:</b> en el eje Y, bajar aumenta Y y subir disminuye Y. Por eso un movimientoY negativo puede hacer que el objeto suba.</div></div>
-<div class="box cyan"><h3>Dibujo: movimientoX y movimientoY</h3>
-<div class="grid2">
-  <div class="visualScene">
-    <span class="actor" style="left:90px;top:90px">🦞</span>
-    <div class="moveTrail" style="left:130px;top:112px;width:130px"></div>
-    <span class="actor" style="left:260px;top:55px">🦞</span>
-    <span class="labelFloat" style="left:135px;top:122px">X + 20</span>
-    <span class="labelFloat" style="left:235px;top:40px">Y - 10</span>
+    public void act(){
+        mover();
+        girar();
+    }
+}</code></pre></div><div class="explainRows"><div class="explainRow green"><div class="explainCode">private int avance;
+private int anguloGiro;</div><div>Atributos que controlan el comportamiento del cohete.</div></div><div class="explainRow orange"><div class="explainCode">public Cohete(int avance, int anguloGiro){...}</div><div>Permite crear cohetes distintos: uno puede avanzar 200 y girar 60; otro puede avanzar 100 y girar 90.</div></div><div class="explainRow blue"><div class="explainCode">move(avance);</div><div>Usa el valor guardado en el atributo avance. No es un número fijo.</div></div><div class="explainRow blue"><div class="explainCode">turn(anguloGiro);</div><div>Usa el valor guardado en el atributo anguloGiro.</div></div><div class="explainRow purple"><div class="explainCode">act(){ mover(); girar(); }</div><div>Ordena la lógica: act() no tiene todo escrito, solo llama a métodos más pequeños.</div></div></div></div></div>
+    <div class="afterGrid"><div class="visualBox"><div class="visualTitle">Ejemplo</div><div class="memoryFlow"><span class="pill">new Cohete(200,60)</span><span class="bigArrow">→</span><div class="tinyObject">avanza 200<br>gira 60°</div></div></div><div class="visualBox"><div class="visualTitle">Patrón</div><p>Si el giro es 60°, después de varias repeticiones se forma un patrón de 6 lados.</p></div><div class="quizBox"><b>Pregunta típica:</b><br>¿Por qué usa <code>move(avance)</code> y no <code>move(200)</code>?<p>Porque usa el atributo del objeto.</p></div></div>
+    
   </div>
-  <div class="box">
-    <p>La langosta no “sabe” a dónde ir por imagen. Lo calcula:</p>
-    <div class="answer">Nueva X = getX() + movimientoX<br>Nueva Y = getY() + movimientoY</div>
+</div>
+<div class="studyExercise" id="s2e8">
+  <div class="studyHead"><span class="numTag">Ej. 8</span><h3>Meteorito: métodos con parámetros</h3><span class="objective">🎯 Usar datos que llegan al método en el momento.</span></div>
+  <div class="studyBody">
+    <div class="goalGrid">
+      <div class="visualBox"><div class="visualTitle">1. ¿Qué hace este ejercicio?</div><div class="screenSmall"><span class="screenActor" style="left:190px;top:70px">☄️</span><div class="miniPath" style="left:70px;top:94px;width:120px"></div><span class="labelFloat" style="left:80px;top:105px">retrocede</span></div><p>No necesita atributos: los valores llegan como parámetros.</p></div>
+      <div class="visualBox miniGoal"><div class="visualTitle">Resultado que debes imaginar</div><p>Antes del código, piensa en el objeto y sus datos internos.</p><ul><li>Qué datos guarda.</li><li>Qué métodos permiten leerlos o cambiarlos.</li><li>Qué pasa cuando se ejecuta.</li></ul></div>
+      <div class="visualBox"><div class="visualTitle">Idea para la prueba</div><p>Si te preguntan por este ejercicio, normalmente debes reconocer <b>atributos</b>, <b>constructores</b>, <b>métodos</b> y el <b>resultado final</b>.</p></div>
+    </div>
+    <div class="processGrid">
+      <div class="stepPanel"><h4>2. Base / plantilla</h4><div class="inner"><pre><code>import greenfoot.*;
+
+public class Meteorito extends Actor
+{
+    public void act()
+    {
+    }
+}</code></pre></div></div>
+      <div class="stepPanel red"><h4>3. Qué se elimina o cambia</h4><div class="inner"><div class="del">No se necesitan atributos si el ejercicio trabaja con parámetros.</div></div></div>
+      <div class="stepPanel green"><h4>4. Qué se agrega</h4><div class="inner"><div class="add">🟢 Método <code>girar(int grados)</code>.</div><div class="add">🟢 Método <code>retroceder(int distancia)</code>.</div><div class="add">🟢 <code>act()</code> llama a ambos con valores concretos.</div></div></div>
+    </div>
+    <div class="codeExplainWrap"><div class="codeExplainTitle">5. Código terminado y explicación al lado</div><div class="codeExplainGrid"><div><pre class="finalCode"><code>import greenfoot.*;
+
+public class Meteorito extends Actor {
+    public void girar(int grados){
+        turn(grados);
+    }
+
+    public void retroceder(int distancia){
+        move(-distancia);
+    }
+
+    public void act(){
+        girar(45);
+        retroceder(20);
+    }
+}</code></pre></div><div class="explainRows"><div class="explainRow blue"><div class="explainCode">public void girar(int grados){
+    turn(grados);
+}</div><div>El valor de <code>grados</code> llega cuando se llama el método. Ejemplo: <code>girar(45)</code>.</div></div><div class="explainRow green"><div class="explainCode">public void retroceder(int distancia){
+    move(-distancia);
+}</div><div>Usa un número negativo para moverse hacia atrás.</div></div><div class="explainRow orange"><div class="explainCode">act(){
+    girar(45);
+    retroceder(20);
+}</div><div>Cada vez que se ejecuta act(), gira 45 y retrocede 20.</div></div></div></div></div>
+    <div class="afterGrid"><div class="visualBox"><div class="visualTitle">Parámetro</div><p><code>girar(45)</code>: 45 entra en <code>grados</code>.</p><p><code>retroceder(20)</code>: 20 entra en <code>distancia</code>.</p></div><div class="visualBox"><div class="visualTitle">Diferencia clave</div><p>Atributo: queda guardado en el objeto.</p><p>Parámetro: llega solo para esa llamada.</p></div><div class="quizBox"><b>Pregunta típica:</b><br>¿Qué hace <code>move(-20)</code>?<p>Respuesta: retrocede 20.</p></div></div>
+    
   </div>
-</div></div>
+</div>
+<div class="studyExercise" id="s2e9">
+  <div class="studyHead"><span class="numTag">Ej. 9</span><h3>Estrella: girar y contar movimientos</h3><span class="objective">🎯 Usar un contador que aumenta cada vez que ocurre una acción.</span></div>
+  <div class="studyBody">
+    <div class="goalGrid">
+      <div class="visualBox"><div class="visualTitle">1. ¿Qué hace este ejercicio?</div><div class="screenSmall"><span class="screenActor" style="left:150px;top:65px">⭐</span><span class="labelFloat" style="left:95px;top:112px">cantidadMovimientos++</span></div><p>Cada vez que cambia, gira y aumenta el contador.</p></div>
+      <div class="visualBox miniGoal"><div class="visualTitle">Resultado que debes imaginar</div><p>Antes del código, piensa en el objeto y sus datos internos.</p><ul><li>Qué datos guarda.</li><li>Qué métodos permiten leerlos o cambiarlos.</li><li>Qué pasa cuando se ejecuta.</li></ul></div>
+      <div class="visualBox"><div class="visualTitle">Idea para la prueba</div><p>Si te preguntan por este ejercicio, normalmente debes reconocer <b>atributos</b>, <b>constructores</b>, <b>métodos</b> y el <b>resultado final</b>.</p></div>
+    </div>
+    <div class="processGrid">
+      <div class="stepPanel"><h4>2. Base / plantilla</h4><div class="inner"><pre><code>import greenfoot.*;
 
+public class Estrella extends Actor
+{
+    public void act()
+    {
+    }
+}</code></pre></div></div>
+      <div class="stepPanel red"><h4>3. Qué se elimina o cambia</h4><div class="inner"><div class="del">Se borra el comentario de ejemplo dentro de act().</div></div></div>
+      <div class="stepPanel green"><h4>4. Qué se agrega</h4><div class="inner"><div class="add">🟢 Atributos gradosGiro y cantidadMovimientos.</div><div class="add">🟢 Constructor por defecto y con parámetros.</div><div class="add">🟢 Método <code>cambiar()</code>.</div><div class="add">🟢 Método <code>mostrarMensaje()</code>.</div></div></div>
+    </div>
+    <div class="codeExplainWrap"><div class="codeExplainTitle">5. Código terminado y explicación al lado</div><div class="codeExplainGrid"><div><pre class="finalCode"><code>import greenfoot.*;
 
-</section>
+public class Estrella extends Actor {
+    private int gradosGiro;
+    private int cantidadMovimientos;
 
-<section class="card" id="figuras"><span class="tag cyan">Preguntas típicas</span><h2>Relación entre giro y figura geométrica</h2><p>Si un objeto avanza siempre la misma distancia y gira siempre el mismo ángulo, se puede saber la figura dividiendo 360° por el ángulo.</p><div class="grid3"><div class="box cyan"><h3>Giro 90°</h3><p>360 ÷ 90 = 4</p><div class="answer">Cuadrado.</div></div><div class="box cyan"><h3>Giro 60°</h3><p>360 ÷ 60 = 6</p><div class="answer">Hexágono.</div></div><div class="box cyan"><h3>Giro 120°</h3><p>360 ÷ 120 = 3</p><div class="answer">Triángulo.</div></div></div></section>
+    public Estrella(){
+        gradosGiro = 0;
+        cantidadMovimientos = 0;
+    }
+
+    public Estrella(int gradosGiro, int cantidadMovimientos){
+        this.gradosGiro = gradosGiro;
+        this.cantidadMovimientos = cantidadMovimientos;
+    }
+
+    public void cambiar(){
+        turn(gradosGiro);
+        cantidadMovimientos++;
+    }
+
+    public String mostrarMensaje(){
+        return "Giro: " + gradosGiro + " Movimientos: " + cantidadMovimientos;
+    }
+
+    public void act(){
+        cambiar();
+    }
+}</code></pre></div><div class="explainRows"><div class="explainRow green"><div class="explainCode">private int gradosGiro;
+private int cantidadMovimientos;</div><div>Un atributo controla el giro y el otro cuenta cuántas veces se ha movido/cambiado.</div></div><div class="explainRow blue"><div class="explainCode">turn(gradosGiro);</div><div>Gira usando el valor guardado.</div></div><div class="explainRow orange"><div class="explainCode">cantidadMovimientos++;</div><div>Suma 1 al contador cada vez que se ejecuta cambiar().</div></div><div class="explainRow purple"><div class="explainCode">return "Giro: " + gradosGiro + ...</div><div>Devuelve un texto con el giro y el total de movimientos.</div></div></div></div></div>
+    <div class="afterGrid"><div class="visualBox"><div class="visualTitle">Contador</div><div class="memoryFlow"><div class="tinyObject">0</div><span class="bigArrow">++</span><div class="tinyObject">1</div><span class="bigArrow">++</span><div class="tinyObject">2</div></div></div><div class="visualBox"><div class="visualTitle">Mensaje</div><p><code>mostrarMensaje()</code> no cambia el objeto; solo devuelve información.</p></div><div class="quizBox"><b>Pregunta típica:</b><br>Si cambiar() se ejecuta 3 veces, ¿cuánto vale cantidadMovimientos?<p>Respuesta: <b>3</b>.</p></div></div>
+    
+  </div>
+</div>
+<div class="studyExercise" id="s2e10">
+  <div class="studyHead"><span class="numTag">Ej. 10</span><h3>Langosta: movimientoX y movimientoY</h3><span class="objective">🎯 Mover un actor sumando valores a su posición actual.</span></div>
+  <div class="studyBody">
+    <div class="goalGrid">
+      <div class="visualBox"><div class="visualTitle">1. ¿Qué hace este ejercicio?</div><div class="plane"><span class="point" style="left:35%;top:65%"></span><span class="labelFloat" style="left:32%;top:68%">posición actual</span><span class="point" style="left:60%;top:45%;background:#f59e0b"></span><span class="labelFloat" style="left:58%;top:38%">nueva posición</span></div><p>La langosta suma movimientoX a getX() y movimientoY a getY().</p></div>
+      <div class="visualBox miniGoal"><div class="visualTitle">Resultado que debes imaginar</div><p>Antes del código, piensa en el objeto y sus datos internos.</p><ul><li>Qué datos guarda.</li><li>Qué métodos permiten leerlos o cambiarlos.</li><li>Qué pasa cuando se ejecuta.</li></ul></div>
+      <div class="visualBox"><div class="visualTitle">Idea para la prueba</div><p>Si te preguntan por este ejercicio, normalmente debes reconocer <b>atributos</b>, <b>constructores</b>, <b>métodos</b> y el <b>resultado final</b>.</p></div>
+    </div>
+    <div class="processGrid">
+      <div class="stepPanel"><h4>2. Base / plantilla</h4><div class="inner"><pre><code>import greenfoot.*;
+
+public class Langosta extends Actor
+{
+    public void act()
+    {
+    }
+}</code></pre></div></div>
+      <div class="stepPanel red"><h4>3. Qué se elimina o cambia</h4><div class="inner"><div class="del">Se borra el comentario de ejemplo dentro de act().</div></div></div>
+      <div class="stepPanel green"><h4>4. Qué se agrega</h4><div class="inner"><div class="add">🟢 Atributos movimientoX y movimientoY.</div><div class="add">🟢 Constructor con parámetros.</div><div class="add">🟢 Getters y setters.</div><div class="add">🟢 Método <code>desplazar()</code> con <code>setLocation()</code>.</div></div></div>
+    </div>
+    <div class="codeExplainWrap"><div class="codeExplainTitle">5. Código terminado y explicación al lado</div><div class="codeExplainGrid"><div><pre class="finalCode"><code>import greenfoot.*;
+
+public class Langosta extends Actor {
+    private int movimientoX;
+    private int movimientoY;
+
+    public Langosta(int movimientoX, int movimientoY){
+        this.movimientoX = movimientoX;
+        this.movimientoY = movimientoY;
+    }
+
+    public int getMovimientoX(){ return movimientoX; }
+    public int getMovimientoY(){ return movimientoY; }
+    public void setMovimientoX(int movimientoX){ this.movimientoX = movimientoX; }
+    public void setMovimientoY(int movimientoY){ this.movimientoY = movimientoY; }
+
+    public void desplazar(){
+        setLocation(getX() + movimientoX, getY() + movimientoY);
+    }
+
+    public void act(){
+        desplazar();
+    }
+}</code></pre></div><div class="explainRows"><div class="explainRow green"><div class="explainCode">private int movimientoX;
+private int movimientoY;</div><div>Valores que indican cuánto se moverá en horizontal y vertical.</div></div><div class="explainRow orange"><div class="explainCode">public Langosta(int movimientoX, int movimientoY){...}</div><div>El constructor recibe los movimientos y los guarda en el objeto.</div></div><div class="explainRow blue"><div class="explainCode">setLocation(getX() + movimientoX, getY() + movimientoY);</div><div>Toma la posición actual y le suma los desplazamientos. Así calcula la nueva ubicación.</div></div><div class="explainRow purple"><div class="explainCode">act(){ desplazar(); }</div><div>Cada vez que Greenfoot ejecuta act(), la langosta cambia de posición.</div></div></div></div></div>
+    <div class="afterGrid"><div class="visualBox"><div class="visualTitle">Ejemplo</div><p>Si está en X=100, Y=80 y movimientoX=20, movimientoY=10:</p><div class="tinyObject">Nueva posición:<br>X=120<br>Y=90</div></div><div class="visualBox"><div class="visualTitle">No confundir</div><p><code>setLocation(20,10)</code> manda a una posición fija.</p><p><code>getX()+20</code> suma a la posición actual.</p></div><div class="quizBox"><b>Pregunta típica:</b><br>Si X=50 y movimientoX=15, ¿nueva X?<p>Respuesta: <b>65</b>.</p></div></div>
+    
+  </div>
+</div><div class="warn"><b>Resumen Semana 2:</b> primero identifica qué datos guarda el objeto, luego qué constructor los inicializa, qué métodos los cambian y qué resultado se obtiene al ejecutar.</div></section><section class="card" id="figuras"><span class="tag cyan">Preguntas típicas</span><h2>Relación entre giro y figura geométrica</h2><p>Si un objeto avanza siempre la misma distancia y gira siempre el mismo ángulo, se puede saber la figura dividiendo 360° por el ángulo.</p><div class="grid3"><div class="box cyan"><h3>Giro 90°</h3><p>360 ÷ 90 = 4</p><div class="answer">Cuadrado.</div></div><div class="box cyan"><h3>Giro 60°</h3><p>360 ÷ 60 = 6</p><div class="answer">Hexágono.</div></div><div class="box cyan"><h3>Giro 120°</h3><p>360 ÷ 120 = 3</p><div class="answer">Triángulo.</div></div></div></section>
 
 
 <section class="card" id="revision"><span class="tag cyan">Revisión final</span><h2>Checklist antes de decir “está listo”</h2><div class="grid3"><div class="box green"><h3>Semana 1</h3><ul><li>Ejercicios 1 al 10 separados.</li><li>Métodos heredados explicados.</li><li>Visuales para movimiento, rotación y borde.</li></ul></div><div class="box orange"><h3>Semana 2</h3><ul><li>Atributos y constructores explicados.</li><li>Getters/setters con traducción.</li><li>Act, Run y clic derecho conectados con el código.</li></ul></div><div class="box cyan"><h3>Práctica</h3><ul><li>Selector de ejercicio.</li><li>Plantilla de código.</li><li>Revisión de errores comunes.</li></ul></div></div></section>
@@ -532,6 +748,9 @@ public Langosta(int movimientoX, int movimientoY)
     </div>
   </div>
 </section>
+
+
+<section class="card" id="diferencias"><span class="tag orange">Para no confundirse</span><h2>🚨 Diferencias que suelen preguntar</h2><p>Esta sección resume las confusiones típicas entre métodos, constructores y acciones de Greenfoot.</p><table class="table diffTable"><tr><th>Concepto</th><th>No es lo mismo que...</th><th>Diferencia clave</th><th>Ejemplo</th></tr><tr><td>Constructor</td><td>Método normal</td><td>Se ejecuta automáticamente al crear el objeto con <span class="pill">new</span>.</td><td><span class="pill">new Punto()</span></td></tr><tr><td>Método normal</td><td>Constructor</td><td>Se ejecuta cuando lo llamas después de crear el objeto.</td><td><span class="pill">p.setX(400)</span></td></tr><tr><td>Getter</td><td>Setter</td><td>Getter lee y devuelve un valor.</td><td><span class="pill">getX()</span></td></tr><tr><td>Setter</td><td>Getter</td><td>Setter cambia un valor y normalmente es <span class="pill">void</span>.</td><td><span class="pill">setX(400)</span></td></tr><tr><td>return</td><td>println</td><td><span class="pill">return</span> entrega un valor al programa; <span class="pill">println</span> lo muestra en consola.</td><td><span class="pill">return X;</span></td></tr><tr><td>void</td><td>int/String</td><td><span class="pill">void</span> no devuelve nada; <span class="pill">int</span> y <span class="pill">String</span> sí deben devolver algo.</td><td><span class="pill">public void avanzar()</span></td></tr><tr><td>move()</td><td>setLocation()</td><td><span class="pill">move()</span> avanza desde donde está; <span class="pill">setLocation()</span> lo manda directo a una coordenada.</td><td><span class="pill">move(20)</span> vs <span class="pill">setLocation(100,300)</span></td></tr><tr><td>turn()</td><td>setRotation()</td><td><span class="pill">turn()</span> suma o resta grados; <span class="pill">setRotation()</span> fija un ángulo exacto.</td><td><span class="pill">turn(45)</span> vs <span class="pill">setRotation(45)</span></td></tr><tr><td>Act</td><td>Run</td><td><span class="pill">Act</span> ejecuta un paso; <span class="pill">Run</span> repite pasos continuamente.</td><td>Ambos llaman a <span class="pill">act()</span></td></tr></table><div class="studyNote"><b>Tip de prueba:</b> si una pregunta dice “devuelve”, piensa en <span class="pill">return</span>. Si dice “modifica”, piensa en setter o método <span class="pill">void</span>. Si dice “al crear”, piensa en constructor.</div></section>
 
 <section class="card" id="chuleta"><span class="tag">Chuleta final</span><h2>Resumen rápido</h2><table class="table"><tr><th>Concepto</th><th>Qué significa</th><th>Ejemplo</th></tr><tr><td>Clase</td><td>Plantilla.</td><td>Abeja, Punto, Carro.</td></tr><tr><td>Objeto</td><td>Elemento creado desde la clase.</td><td>new Abeja()</td></tr><tr><td>Atributo</td><td>Dato interno.</td><td>anios, panal, gasolina.</td></tr><tr><td>Constructor</td><td>Da valores al crear.</td><td>public Punto()</td></tr><tr><td>Getter</td><td>Lee un dato.</td><td>getX()</td></tr><tr><td>Setter</td><td>Cambia un dato.</td><td>setX(500)</td></tr><tr><td>void</td><td>No devuelve resultado.</td><td>setX(), avanzar()</td></tr><tr><td>return</td><td>Devuelve un valor.</td><td>return X;</td></tr><tr><td>this</td><td>Se refiere al objeto actual.</td><td>this.X = X;</td></tr><tr><td>Act</td><td>Ejecuta un paso.</td><td>Llama a act().</td></tr><tr><td>Run</td><td>Ejecuta continuamente.</td><td>Repite act().</td></tr></table><div class="danger" style="margin-top:16px"><b>No confundas:</b> guardar proyecto guarda archivos/código; guardar mundo conserva los objetos ubicados en el escenario.</div></section>
 </main><div class="footer">Guía visual de apoyo · POO con Greenfoot · Semanas 1 y 2</div>
@@ -1077,6 +1296,35 @@ document.getElementById('score').textContent=`${ok}/${total} puntos clave`;docum
 function item(type,title,msg){const icon=type==='ok'?'✓':(type==='bad'?'✗':'!');return `<div class="checkItem"><div class="checkIcon ${type}">${icon}</div><div><b>${title}</b><br><span class="muted">${msg}</span></div></div>`;}
 function escapeHtml(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 document.addEventListener('DOMContentLoaded',()=>{updateHelp();loadTemplate();document.getElementById('exerciseSelect').addEventListener('change',()=>{updateHelp();loadTemplate();});});
+</script>
+
+
+<script>
+(function(){
+const data={
+ s2e1:{mem:['Constructor = crea e inicializa objetos.','Getter = lee un atributo y usa return.','Setter = modifica un atributo y normalmente es void.','this.X = atributo del objeto; X = parámetro recibido.'],err:['No borrar sampleMethod() y dejar código que no pide el ejercicio.','Escribir return; dentro de un getter int. Debe ser return X; o return Y;.','Confundir this.X con X: this.X es el dato guardado en el objeto.'],qs:['Si p = new Punto(100,50) y luego p.setY(300), ¿cuánto vale Y? → 300.','¿Qué constructor usa new Punto()? → Constructor por defecto.','¿Qué devuelve getX()? → El valor actual de X.']},
+ s2e2:{mem:['PruebaPunto sirve para comprobar que Punto funciona.','p1 y p2 son objetos distintos.','System.out.println() muestra en consola, no dibuja en Greenfoot.'],err:['Creer que p1 aparece en el mundo: Punto no hereda de Actor.','Olvidar usar getX() y getY() para leer los valores.'],qs:['¿Qué imprime p1 si se creó con new Punto()? → (300,200).','¿Qué imprime p2 si se creó con new Punto(100,50)? → (100,50).']},
+ s2e3:{mem:['Abeja hereda de Actor, por eso se ve en Greenfoot.','String siempre usa comillas.','El constructor con parámetros recibe datos desde new Abeja(...).'],err:['new Abeja(5, Panal 2) está mal porque falta comillas.','Confundir int con String: anios es número, panal es texto.'],qs:['¿Qué tipo de dato es panal? → String.','¿Por qué Abeja aparece en el mundo? → Porque extends Actor.']},
+ s2e4:{mem:['act() se ejecuta con Act o Run.','move(200) avanza; turn(-90) gira.','anios++ significa anios = anios + 1.'],err:['Pensar que turn(-90) mueve: solo cambia dirección.','Olvidar que obtenerDatos() debe retornar un String.'],qs:['Si anios vale 5 y ejecutas aumentarAnios(), ¿cuánto queda? → 6.','¿Qué figura forma con giro de 90°? → Cuadrado.']},
+ s2e5:{mem:['Edificio guarda datos y calcula un total.','boolean solo puede ser true o false.','calcularDepartamentos() reutiliza pisos * departamentosPorPiso.'],err:['Escribir habitable como texto "true" en vez de boolean true.','Repetir el cálculo en analizar() en vez de usar calcularDepartamentos().'],qs:['Si pisos=10 y deptosPorPiso=4, ¿total? → 40.','¿Qué devuelve analizar()? → Un String con información.']},
+ s2e6:{mem:['Carro tiene estado: gasolina, marca y categoría.','avanzar() mueve y descuenta gasolina.','act() puede llamar a otro método para ordenar el código.'],err:['Olvidar descontar gasolina después de move().','Pensar que gasolina se reinicia sola: cambia con cada avance.'],qs:['Si gasolina es 10 y avanza una vez, ¿cuánto queda? → 9.9.','¿avanzar() devuelve algo? → No, es void.']},
+ s2e7:{mem:['Cohete combina move(avance) y turn(anguloGiro).','Los atributos controlan cuánto avanza y cuánto gira.','La figura depende del ángulo: 360 ÷ ángulo.'],err:['Poner números fijos en move() y turn() cuando el ejercicio pide usar atributos.','Confundir avance con anguloGiro.'],qs:['Si el giro es 60°, ¿qué figura puede formar? → Hexágono.','¿Qué hace mover()? → move(avance).']},
+ s2e8:{mem:['Persona guarda nombre, edad y otros datos.','Los métodos pueden devolver texto resumen.','Los setters permiten actualizar información.'],err:['Dejar atributos públicos cuando deberían ser private.','Olvidar return en un método que devuelve String.'],qs:['¿Para qué sirve un getter de nombre? → Leer el nombre.','¿Qué modifica setEdad()? → El atributo edad.']},
+ s2e9:{mem:['Un método puede calcular usando atributos.','return entrega el resultado del cálculo.','Los datos internos cambian solo si un método los modifica.'],err:['Usar println cuando el ejercicio pide devolver con return.','Confundir mostrar un resultado con retornarlo.'],qs:['¿Qué palabra se usa para devolver un valor? → return.','¿Qué significa void? → No devuelve nada.']},
+ s2e10:{mem:['Primero identifica atributos, luego constructores y finalmente métodos.','La explicación del código debe conectarse con el resultado esperado.','Si el objeto hereda de Actor, aparece en Greenfoot; si no, queda en memoria.'],err:['Copiar código sin entender qué parte corresponde a atributo, constructor o método.','Mezclar Semana 1 visual con Semana 2 de código sin distinguir objetivos.'],qs:['¿Qué revisas primero en un ejercicio POO? → Qué datos debe guardar el objeto.','¿Qué diferencia hay entre clase y objeto? → Clase es plantilla; objeto es instancia.']}
+};
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+for(const [id,d] of Object.entries(data)){
+ const el=document.getElementById(id); if(!el || el.querySelector('.studyBoost')) continue;
+ const wrap=document.createElement('div'); wrap.className='studyBoost';
+ wrap.innerHTML=`<div class="boostCard memory"><h4>🧠 Lo que debes memorizar</h4><ul>${d.mem.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+ <div class="boostCard errors"><h4>❌ Errores típicos</h4><div class="goodbad">${d.err.map(x=>`<div class="badExample">${esc(x)}</div>`).join('')}</div></div>
+ <div class="boostCard questions"><h4>🎓 Preguntas de prueba</h4>${d.qs.map(x=>`<div class="questionItem">${esc(x)}</div>`).join('')}</div>`;
+ const body=el.querySelector('.studyBody');
+ const strip=body.querySelector('.summaryStrip');
+ if(strip) body.insertBefore(wrap, strip); else body.appendChild(wrap);
+}
+})();
 </script>
 
 </body>
